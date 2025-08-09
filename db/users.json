@@ -1,27 +1,71 @@
 [
-    {
-        "id": "1",
-        "name": "name1",
-        "age": 26
-    },
-    {
-        "id": "2",
-        "name": "name2",
-        "age": 27
-    },
-    {
-        "id": "3",
-        "name": "name3",
-        "age": 28
-    },
-    {
-        "id": "4",
-        "name": "name4",
-        "age": 29
-    },
-    {
-        "id": "5",
-        "name": "name5",
-        "age": 30
-    }
+  {
+    "id": "1",
+    "name": "Nick",
+    "email": "nick@gmail.com",
+    "age": 26
+  },
+  {
+    "id": "3",
+    "name": "Kenny",
+    "email": "kenny@gmail.com",
+    "age": 28
+  },
+  {
+    "id": "4",
+    "name": "Lucas",
+    "email": "lucas@gmail.com",
+    "age": 29
+  },
+  {
+    "id": "5",
+    "name": "Ani",
+    "email": "ani@gmail.com",
+    "age": 30
+  },
+  {
+    "id": "6",
+    "name": "Mary",
+    "email": "mary@gmail.com",
+    "age": 31
+  },
+  {
+    "id": "7",
+    "name": "Charlotte",
+    "email": "charlotte@gmail.com",
+    "age": 32
+  },
+  {
+    "id": "8",
+    "name": "Jenny",
+    "email": "jenny@gmail.com",
+    "age": 33
+  },
+  {
+    "id": "9",
+    "name": "Ana",
+    "email": "ana@gmail.com",
+    "age": 34
+  },
+  {
+    "name": "Alice Johnson",
+    "age": 25,
+    "email": "alice@example.com",
+    "password": "mypassword123",
+    "id": "1754688360702"
+  },
+  {
+    "name": "Duplicate Email",
+    "age": 40,
+    "email": "violet@example.com",
+    "password": "anotherpass",
+    "id": "1754688547446"
+  },
+  {
+    "name": "Duplicate Email",
+    "age": 40,
+    "email": "viola@example.com",
+    "password": "anotherpass",
+    "id": "1754688633845"
+  }
 ]
